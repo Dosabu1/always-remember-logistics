@@ -103,6 +103,8 @@ nav a:hover{
         min-height: 400px;
         padding: 40px 20px;
         text-align: center;
+        background-size: contain;
+        background-position: center;
     }
 
     .hero h2 {
