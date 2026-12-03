@@ -95,7 +95,7 @@ nav a:hover{
         rgba(0,0,0,0.85),
         rgba(0,0,0,0.15)
      ),
-    url(images/very.new.logo.jpg);
+        url("very.new.logo.jpg");
 
     background-size: cover;
     background-position: center;
