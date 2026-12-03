@@ -76,53 +76,64 @@ nav a:hover{
     .services-grid {
         grid-template-columns: 1fr;
     }
-    .header{
+
+    header {
         flex-direction: column;
         gap: 20px;
         padding: 15px;
     }
-    .Company-logo{
-        display: flex;
+
+    .Company-logo {
+        width: 220px;
     }
+
     nav {
         display: flex;
         justify-content: center;
         gap: 15px;
         flex-wrap: wrap;
     }
-    
+
     nav a {
         margin: 0;
         font-size: 14px;
     }
-    .hero{
+
+    .hero {
         min-height: 400px;
         padding: 40px 20px;
         text-align: center;
     }
-    .hero  h2{
+
+    .hero h2 {
         font-size: 32px;
     }
-    .hero h3{
-        font-size: 24p;
+
+    .hero h3 {
+        font-size: 24px;
     }
-    .hero p{
-        font-size: 16p;
+
+    .hero p {
+        font-size: 16px;
     }
-    .btn, .btn-secondary{
+
+    .btn, .btn-secondary {
         font-size: 14px;
         padding: 12px 20px;
         margin: 5px;
     }
-    .footer{
+
+    footer {
         padding: 25px 15px;
         font-size: 14px;
     }
-    .footer-info{
+
+    .footer-info {
         flex-direction: column;
         gap: 10px;
     }
-    .footer-numbers{
+
+    .footer-numbers {
         font-size: 16px;
     }
 }
