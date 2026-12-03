@@ -72,9 +72,14 @@ nav a:hover{
     grid-template-columns: repeat(3, 1fr);
     gap: 20px;
 }
-@media (max-width: 769px) and (max-width:1024px) {
+@media (max-width: 768px) {
     .services-grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: 1fr;
+    }
+    .header{
+        flex-dirction: column;
+        gap: 20px;
+        padding: 15px;
     }
 }
 .service-card {
