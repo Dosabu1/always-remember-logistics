@@ -9,8 +9,9 @@
 <body>
 
     <header>
-        <img class="Company-logo" src="logo.png" alt="Always Remember Logistics Logo">
-        <nav>
+        <img class="Company-logo" src="images/logo.png" alt="Always Remember Logistics Logo">
+        <button class="menu-toggle" id="menu-toggle">☰</button>
+        <nav id="nav-menu">
             <a href="#home">home</a>
             <a href="#about">about</a>
             <a href="#services">services</a>
@@ -39,6 +40,20 @@
         transportation company focused on
         reliable freight services.
             </p>
+            <div class="about-grid">
+                <div class="about-card">
+                    <h3>Our Mission</h3>
+                    <p>Safe and dependable freight transportation.</p>
+                </div>
+                <div class="about-card">
+                    <h3>Our Vision</h3>
+                    <p>Building long-term relationships with our customers.</p>
+                </div>
+                <div class="about-card">
+                    <h3>Our Values</h3>
+                    <p>Safety, reliability and professionalism.</p>
+                </div>
+            </div>
         </section>
 
         <section id="services">
@@ -59,11 +74,87 @@
                 </div>
             </div>
         </section>
+        <section class="why-us">
+            <h2>Why Choose Us</h2>
+        <div class="advantages-grid">
+            <div class="advantage-card">
+                <h3>safely First</h3>
+                <p>Commitment to cargo safety.</p>
+            </div>
+            <div class="advantage-card">
+                <h3>Reliable Delivery</h3>
+                <p>Focused on timely transportation.</p>
+            </div>
+            <div class="advantage-card">
+                <h3>Freight Solutions</h3>
+                <p>Transportation across America.</p>
+            </div>
+            <div class="advantage-card">
+                <h3>Customer Support</h3>
+                <p>Clear communication with customers.</p>
+            </div>
+        </div>
+        </section>
+        <section  id="quote" class="quote">
+            <h2>Request a Quote</h2>
+            <p>Get a personalized freight transportation quote.</p>
+
+            <form class="quote-form">
+                <div class="form-grid">
+                    <div class="form-quote">
+                        <label>Full Name</label>
+                        <input type="text" placeholder="Your name">
+                    </div>
+                    <div class="form-quote">
+                        <label>phone number</label>
+                        <input type="tel" placeholder="Your phone number">
+                    </div>
+                    <div class="form-quote">
+                        <label>Pickup Location</label>
+                        <input type="text" placeholder="City,State.">
+                    </div>
+                    <div class="form-quote">
+                        <label>Delivery Location</label>
+                        <input type="text" placeholder="City, State">
+                    </div>                    
+                </div>
+
+                    <div class="form-quote">
+                        <label>Email Address</label>
+                        <input type="email" placeholder="Your email">
+                    </div>
+
+                <div class="form-quote">
+                    <label>Cargo details</label>
+                    <textarea placeholder="Tell us about your shipment..." rows="5"></textarea>
+                </div>
+                <button type="submit" class="quote-btn">Request Quote</button>
+            </form>
+        </section>
         <section id="contact" class="contact">
-            <h2>Contact Us</h2>
-            <p>Have questions about transportation?</p>
-            <p>Get in touch with our team.</p>
-            <a href="#services" class="contact-number">+1 2246641544</a>
+                <h2>Contact Us</h2>
+                <p>Have questions about transportation?</p>
+                <p>Get in touch with our team.</p>            
+            <div class="contact-grid">
+
+                <div class="contact-card">
+                    <h3>Director</h3>
+                    <p>Management & Partnerships</p>
+                    <a href="tel:+12246641544" class="contact-btn">
+                        Call Director
+                    </a>
+                </div>
+                <div class="contact-card">
+                    <h3>Dispatch</h3>
+                    <p>Freight coordination and shipment updates.</p>
+                    <a href="#" class="contact-btn">Contact Dispatch</a>
+                </div>
+                <div class="contact-card">
+                    <h3>Customer Support</h3>
+                    <p>Questions, assistance and customer service.</p>
+                    <a href="#" class="contact-btn">Contact Support</a>
+                </div>
+            </div>
         </section>
     </main>
     <footer>
@@ -78,5 +169,6 @@
             <div class="footer-line"></div>
         </div>
     </footer>
+    <script src="script.js"></script>
 </body>
 </html>
